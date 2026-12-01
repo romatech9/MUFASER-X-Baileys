@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/header.svg" width="100%" alt="MUFASER-X Baileys"/>
 
-# MUFASER-X BAILEYS 
+## MUFASER-X BAILEYS 
 The Power Behind WhatsApp Integration
 
 A modern WhatsApp WebSocket library built for developers, automation engineers, and innovative applications.
