@@ -4,7 +4,7 @@
 ## MUFASER-X BAILEYS
 
 ```bash
-mufaserx-baileys 8.0.1-rt31
+"mufaserx-baileys": "8.0.1-rt31",
 ```
 The Power Behind WhatsApp Integration
 
