@@ -1,0 +1,147 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410" role="img" aria-label="MUFASER-X BAILEYS — WhatsApp WebSocket Library">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050817"/>
+      <stop offset=".55" stop-color="#10143b"/>
+      <stop offset="1" stop-color="#071e30"/>
+    </linearGradient>
+
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#00ffa3"/>
+      <animate attributeName="x1" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#00ffa3"/>
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="clip">
+      <rect width="1000" height="410" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="410" fill="url(#bg)"/>
+
+    <circle cx="500" cy="105" r="170" fill="url(#halo)">
+      <animate attributeName="r" values="130;180;130" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Background grid -->
+    <g stroke="#4776a8" stroke-opacity=".12" stroke-width="1">
+      <path d="M0 40H1000 M0 90H1000 M0 140H1000 M0 190H1000 M0 240H1000 M0 290H1000 M0 340H1000"/>
+      <path d="M100 0V410 M200 0V410 M300 0V410 M400 0V410 M500 0V410 M600 0V410 M700 0V410 M800 0V410 M900 0V410"/>
+    </g>
+
+    <!-- Floating particles -->
+    <g fill="#65f7ff">
+      <circle cx="110" cy="330" r="2">
+        <animate attributeName="cy" values="330;70;330" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.9;0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="240" cy="350" r="2.5">
+        <animate attributeName="cy" values="350;80;350" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="790" cy="340" r="2">
+        <animate attributeName="cy" values="340;65;340" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.8;0" dur="9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="900" cy="300" r="2.5">
+        <animate attributeName="cy" values="300;60;300" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="350" cy="320" r="1.5">
+        <animate attributeName="cy" values="320;70;320" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.9;0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="670" cy="350" r="2">
+        <animate attributeName="cy" values="350;80;350" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.9;0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Animated logo rings -->
+    <circle cx="500" cy="103" r="67" fill="none" stroke="url(#ring)" stroke-width="2.5" stroke-dasharray="8 9" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0 500 103" to="360 500 103" dur="16s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="500" cy="103" r="57" fill="none" stroke="#00e5ff" stroke-width="1.5" stroke-dasharray="3 10" opacity=".8">
+      <animateTransform attributeName="transform" type="rotate" from="360 500 103" to="0 500 103" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="500" cy="103" r="49" fill="#0b1930" stroke="#00e5ff" stroke-width="2"/>
+
+    <!-- Original MX logo -->
+    <text x="500" y="119" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="43"
+      font-weight="900" fill="url(#title)" filter="url(#glow)">MX</text>
+
+    <circle cx="500" cy="103" r="53" fill="none" stroke="#a78bfa" stroke-opacity=".6">
+      <animate attributeName="stroke-opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top label -->
+    <text x="500" y="195" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="14"
+      letter-spacing="7" fill="#75eaff">WHATSAPP WEBSOCKET LIBRARY</text>
+
+    <!-- Main title -->
+    <text x="500" y="263" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="59"
+      font-weight="900" letter-spacing="1"
+      fill="#00e5ff" opacity=".35" filter="url(#glow)">MUFASER-X</text>
+
+    <text x="500" y="263" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="59"
+      font-weight="900" letter-spacing="1"
+      fill="url(#title)">MUFASER-X</text>
+
+    <text x="500" y="303" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="27"
+      font-weight="800" letter-spacing="5"
+      fill="#ffffff">BAILEYS</text>
+
+    <!-- Animated subtitle -->
+    <text x="500" y="340" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="17"
+      fill="#b6d9f5">Powering WhatsApp Integration &amp; Automation</text>
+
+    <!-- Bottom waves -->
+    <path d="M0 365 Q125 340 250 365 T500 365 T750 365 T1000 365 V410 H0Z"
+      fill="#00e5ff" fill-opacity=".13">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-250 0;0 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+
+    <path d="M0 380 Q125 355 250 380 T500 380 T750 380 T1000 380 V410 H0Z"
+      fill="#a78bfa" fill-opacity=".19">
+      <animateTransform attributeName="transform" type="translate" values="-200 0;0 0;-200 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+
+    <path d="M0 393 Q125 375 250 393 T500 393 T750 393 T1000 393 V410 H0Z"
+      fill="#00ffa3" fill-opacity=".16"/>
+
+    <text x="500" y="399" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="11"
+      letter-spacing="3" fill="#b5eaff">ROMA-TECH |  POWERED BY MUFASER-X</text>
+  </g>
+</svg>
+      
