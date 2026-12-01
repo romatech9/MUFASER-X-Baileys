@@ -48,10 +48,10 @@ Developer| ROMA-TECH
 Organization| MUFASER-X
 Language| TypeScript
 Base Technology| Baileys
-Repository|``` "GitHub Repository" (https://github.com/romatech9/MUFASER-X-Baileys```)
+Repository|"GitHub Repository" (https://github.com/romatech9/MUFASER-X-Baileys)
 
 ### GETTING STARTED 
-
+```
 Installation
 
 Install directly from GitHub:
@@ -69,7 +69,7 @@ import makeWASocket from 'mufaserx-baileys'
 const sock = makeWASocket({
     printQRInTerminal: true
 })
-
+```
 ### BUILT FOR DEVELOPER'S 
 
 We believe great development tools should give creators the freedom to experiment, build, and innovate
