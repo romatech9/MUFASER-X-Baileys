@@ -114,10 +114,33 @@ Developer of MUFASER-X
 
 ---
 
-<div align="center">POWERED BY MUFASER-X
+### PROJECT STRUCTURE
 
-Created with passion. Built for developers. Driven by innovation.
+```
+MUFASER-X-Baileys/
+├── src/
+│   ├── index.ts             Main entry point
+│   ├── Socket/
+│   │   └── index.ts         WhatsApp WebSocket connection
+│   ├── Types/
+│   │   └── index.ts         TypeScript type definitions
+│   ├── Utils/
+│   │   └── index.ts         Shared utility functions
+│   ├── Auth/
+│   │   └── index.ts         Authentication and session helpers
+│   ├── Messages/
+│   │   └── index.ts         Message handling
+│   ├── Groups/
+│   │   └── index.ts         Group management
+│   └── Media/
+│       └── index.ts         Media handling
+├── lib/                     Compiled JavaScript output
+├── package.json             Package metadata and scripts
+├── tsconfig.json            TypeScript configuration
+├── README.md                Project documentation
+├── LICENSE                  MIT License
+└── .gitignore               Git ignored files
+```
 
-ROMA-TECH — From Uganda to the world.
+---
 
-</div>
