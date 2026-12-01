@@ -3,6 +3,9 @@
   
 ## MUFASER-X BAILEYS
 
+```bash
+mufaserx-baileys 8.0.1-rt31
+```
 The Power Behind WhatsApp Integration
 
 A modern WhatsApp WebSocket library built for developers, automation engineers, and innovative applications.
@@ -45,7 +48,7 @@ Developer| ROMA-TECH
 Organization| MUFASER-X
 Language| TypeScript
 Base Technology| Baileys
-Repository| "GitHub Repository" (https://github.com/romatech9/MUFASER-X-Baileys)
+Repository|``` "GitHub Repository" (https://github.com/romatech9/MUFASER-X-Baileys```)
 
 ### GETTING STARTED 
 
