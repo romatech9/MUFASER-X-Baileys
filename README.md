@@ -11,7 +11,7 @@ Maintained with passion by ROMA-TECH
 
 </div>---
 
-### WELCOME TO MUFASER-X BAILEYS
+### MUFASER-X BAILEYS
 
 Welcome to MUFASER-X BAILEYS, a developer-focused WhatsApp WebSocket library created to make WhatsApp integration more accessible, flexible, and powerful.
 
@@ -89,7 +89,7 @@ MUFASER-X BAILEYS represents our commitment to learning, building, improving, an
 
 This is more than a package name. It is part of the MUFASER-X vision: creating useful technology and empowering developers to turn ideas into working projects.
 
-### CREDITS & ACKNOWLEDGEMENT
+### ACKNOWLEDGEMENT
 
 We sincerely acknowledge the original Baileys project maintainers and contributors for their technical work and contributions.
 
