@@ -1,12 +1,12 @@
-# Contributor Covenant Code of Conduct
+Contributor Covenant Code of Conduct
 
-## Our Pledge
+Our Pledge
 
-We as members, contributors, and leaders pledge to make participation in the Baileys community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+We as members, contributors, and leaders of the MUFASER-X BAILEYS community pledge to make participation a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
-## Our Standards
+Our Standards
 
 Examples of behavior that contributes to a positive environment:
 
@@ -24,77 +24,85 @@ Examples of unacceptable behavior:
 - Publishing others' private information without explicit permission
 - Other conduct which could reasonably be considered inappropriate in a professional setting
 
-## Project-Specific Conduct
+Project-Specific Conduct
 
-Baileys is a dual-use library. It can be used for legitimate automation, bots, and integrations, and it can be used for spam, stalkerware, scraping, and ToS-breaking automation. Contributions whose primary purpose is to enable abuse will be rejected. This includes but is not limited to:
+MUFASER-X BAILEYS is a dual-use WhatsApp WebSocket library. It can be used for legitimate automation, bots, and integrations, and it can also be used for spam, stalkerware, scraping, and Terms of Service-breaking automation.
+
+Contributions whose primary purpose is to enable abuse will be rejected. This includes but is not limited to:
 
 - Bypassing WhatsApp's anti-spam, rate-limiting, or account-restriction mechanisms
 - Mass unsolicited messaging features
 - Scraping users or contacts without their consent
 - Evasion techniques specifically designed to hide automation from WhatsApp
 
-Discussion of how WhatsApp's restrictions work in order to handle them gracefully (e.g., backing off when restricted, surfacing the restriction to the application) is fine and necessary. The line is intent: are we *responding to* the platform's behavior, or *defeating* it?
+Discussion of how WhatsApp's restrictions work in order to handle them gracefully (e.g., backing off when restricted, surfacing the restriction to the application) is fine and necessary.
 
-## AI Policy
+The line is intent: are we responding to the platform's behavior, or defeating it?
 
-This project welcomes AI-assisted contributions. Most of us use them. The rules:
+AI Policy
 
-1. **You are the author.** AI tools (Claude, Copilot, Cursor, Codex, ChatGPT, etc.) are tools. The human who opens the PR is responsible for every line in it — correctness, license compatibility, security implications, and adherence to the rest of this Code of Conduct. "The AI wrote it" is not a defense.
+This project welcomes AI-assisted contributions. AI tools such as Claude, Copilot, Cursor, Codex, and ChatGPT are welcome. The rules:
 
-2. **Disclose AI use in PRs.** A one-line note in the PR description is enough — for example: *"Drafted with Claude Code, reviewed and tested by me."* You don't need to enumerate every prompt. The point is that reviewers know to look closer at things AI tools commonly get wrong (hallucinated APIs, invented protocol details, plausible-but-wrong refactors).
+1. You are the author. AI tools are assistants. The human who opens the PR is responsible for every line in it — correctness, license compatibility, security implications, and adherence to the rest of this Code of Conduct. "The AI wrote it" is not a defense.
 
-3. **Review before you submit.** Don't open PRs with code you haven't read. Don't open PRs with code you don't understand well enough to defend in review. If a reviewer asks "why does this work?" and your answer is "the AI suggested it," the PR will be closed.
+2. Disclose AI use in PRs. A one-line note in the PR description is enough — for example: "Drafted with ChatGPT, reviewed and tested by me." You don't need to enumerate every prompt. The point is that reviewers know to look closer at things AI tools commonly get wrong (hallucinated APIs, invented protocol details, plausible-but-wrong refactors).
 
-4. **Test what the AI produced.** Run `yarn lint` and `yarn test` locally. AI tools confidently generate code that doesn't compile or doesn't pass existing tests — catch that before it hits CI.
+3. Review before you submit. Don't open PRs with code you haven't read. Don't open PRs with code you don't understand well enough to defend in review. If a reviewer asks "why does this work?" and your answer is "the AI suggested it," the PR may be closed.
 
-5. **Don't paste secrets into AI tools.** This includes:
-   - `baileys_auth_info/` and any other auth/session state — these contain Signal identity keys equivalent to long-lived credentials
-   - `.env` files, API tokens, signing keys
+4. Test what the AI produced. Run "yarn lint" and "yarn test" locally. AI tools can confidently generate code that doesn't compile or doesn't pass existing tests — catch that before it reaches CI.
+
+5. Don't paste secrets into AI tools. This includes:
+   
+   - "baileys_auth_info/" and any other auth/session state — these contain Signal identity keys equivalent to long-lived credentials
+   - ".env" files, API tokens, signing keys
    - Real user phone numbers, message content, or contact lists from production systems
-   Most AI providers retain prompts for some period; treat anything you paste as published.
+   
+   Treat anything you paste into an AI tool as potentially exposed.
 
-6. **Don't use AI to mass-generate issues, PRs, or comments.** Drive-by AI-generated PRs that "fix" non-bugs, add unnecessary tests, or reformat unrelated code waste maintainer time and will be closed without detailed review. If you're using an autonomous agent, supervise it.
+6. Don't use AI to mass-generate issues, PRs, or comments. Drive-by AI-generated PRs that "fix" non-bugs, add unnecessary tests, or reformat unrelated code waste maintainer time and may be closed without detailed review. If you're using an autonomous agent, supervise it.
 
-7. **Hallucinated protocol details are a security issue.** Baileys talks to a closed-source server. AI tools will confidently invent stanza shapes, attribute names, and error codes that don't exist. Verify against real captures, the existing test fixtures, or the WAProto definitions before submitting.
+7. Hallucinated protocol details are a security issue. MUFASER-X BAILEYS communicates with a closed-source server. AI tools may confidently invent stanza shapes, attribute names, and error codes that don't exist. Verify against real captures, existing test fixtures, or the WAProto definitions before submitting.
 
-8. **License-compatible output only.** If you use an AI tool that may surface code from incompatible licenses (GPL, AGPL, proprietary), don't submit that output. We can't accept it. Baileys is MIT.
+8. License-compatible output only. If you use an AI tool that may surface code from incompatible licenses (GPL, AGPL, proprietary, etc.), don't submit that output. MUFASER-X BAILEYS is licensed under the MIT License.
 
-Following this policy doesn't slow you down — it just keeps the bar consistent between AI-assisted and hand-written contributions.
+Following this policy doesn't slow us down — it helps keep the standards consistent between AI-assisted and hand-written contributions.
 
-## Enforcement
+Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the maintainers at **rajeh@reforward.dev**. All complaints will be reviewed and investigated promptly and fairly. The maintainers are obligated to respect the privacy and security of the reporter of any incident.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers at [YOUR OFFICIAL MAINTAINER EMAIL].
 
-For security vulnerabilities (which are not Code of Conduct issues), see **[SECURITY.md](SECURITY.md)**.
+All complaints will be reviewed and investigated promptly and fairly. The maintainers are obligated to respect the privacy and security of the reporter of any incident.
 
-## Enforcement Guidelines
+For security vulnerabilities (which are not Code of Conduct issues), see "SECURITY.md" (SECURITY.md).
+
+Enforcement Guidelines
 
 Maintainers will follow these Community Impact Guidelines in determining the consequences for any action they deem in violation of this Code of Conduct:
 
-### 1. Correction
+1. Correction
 
-**Community Impact:** Use of inappropriate language or other behavior deemed unprofessional or unwelcome in the community.
+Community Impact: Use of inappropriate language or other behavior deemed unprofessional or unwelcome in the community.
 
-**Consequence:** A private, written warning from the maintainers, providing clarity around the nature of the violation and an explanation of why the behavior was inappropriate. A public apology may be requested.
+Consequence: A private, written warning from the maintainers, providing clarity around the nature of the violation and an explanation of why the behavior was inappropriate. A public apology may be requested.
 
-### 2. Warning
+2. Warning
 
-**Community Impact:** A violation through a single incident or series of actions.
+Community Impact: A violation through a single incident or series of actions.
 
-**Consequence:** A warning with consequences for continued behavior. No interaction with the people involved, including unsolicited interaction with those enforcing the Code of Conduct, for a specified period of time. Violating these terms may lead to a temporary or permanent ban.
+Consequence: A warning with consequences for continued behavior. No interaction with the people involved, including unsolicited interaction with those enforcing the Code of Conduct, for a specified period of time. Violating these terms may lead to a temporary or permanent ban.
 
-### 3. Temporary Ban
+3. Temporary Ban
 
-**Community Impact:** A serious violation of community standards, including sustained inappropriate behavior.
+Community Impact: A serious violation of community standards, including sustained inappropriate behavior.
 
-**Consequence:** A temporary ban from any sort of interaction or public communication with the community for a specified period of time. Violating these terms may lead to a permanent ban.
+Consequence: A temporary ban from any sort of interaction or public communication with the community for a specified period of time. Violating these terms may lead to a permanent ban.
 
-### 4. Permanent Ban
+4. Permanent Ban
 
-**Community Impact:** Demonstrating a pattern of violation of community standards, including sustained inappropriate behavior, harassment of an individual, or aggression toward or disparagement of classes of individuals. Also: contributions or behavior aimed at enabling abuse (see § Project-Specific Conduct).
+Community Impact: Demonstrating a pattern of violation of community standards, including sustained inappropriate behavior, harassment of an individual, or aggression toward or disparagement of classes of individuals. This also includes contributions or behavior aimed at enabling abuse (see Project-Specific Conduct).
 
-**Consequence:** A permanent ban from any sort of public interaction within the community.
+Consequence: A permanent ban from any sort of public interaction within the community.
 
-## Attribution
+Attribution
 
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1, with project-specific and AI-policy sections added by the Baileys maintainers.
+This Code of Conduct is adapted from the "Contributor Covenant" (https://www.contributor-covenant.org/), version 2.1, with project-specific and AI-policy sections adapted for the MUFASER-X BAILEYS project by ROMA-TECH 
