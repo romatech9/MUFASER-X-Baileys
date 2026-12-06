@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg"
+<img src="assets/header.svg"
 	
 		
 ## MUFASER-X BAILEYS 
@@ -9,8 +9,6 @@ The Power Behind WhatsApp Integration
 A modern WhatsApp WebSocket library built for developers, automation engineers, and innovative applications.
 
 Maintained with passion by ROMA-TECH 
-
-</div>---
 
 ### WELCOME TO MUFASER-X BAILEYS
 
