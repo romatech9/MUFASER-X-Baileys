@@ -3,7 +3,9 @@
 </div><br/><div align="center">
 
 ## MUFASER-X BAILEYS 
-
+```
+"@whiskeysockets/baileys": "npm:mufaserx-baileys@8.0.1-rt31",
+```
 The Power Behind WhatsApp Integration
 
 A modern WhatsApp WebSocket library built for developers, automation engineers, and innovative applications.
